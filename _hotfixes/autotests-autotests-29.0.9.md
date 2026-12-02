@@ -1,0 +1,17 @@
+---
+title: "Autotests hotfixes - 29.0.9 Autotests, Release date December 1, 2026 - Hotfixes"
+product: Autotests
+version: "29.0.9"
+subproduct: Autotests
+minor_version: "29.0"
+date: 2026-12-01 00:00:00+00:00
+order: 10
+guid: 80377f3819a7037cd66206d05900e1871f697bf6
+---
+
+<strong>85270 Wrong Time on Self Service Kiosk Transaction</strong>
+<ul><li>Details not available.</li></ul>
+<strong>92095 Swipe Left panel no longer fails with "The record is not open."</strong>
+<ul><li>In the POS Swipe Left panel, an error could appear when a row was selected while no published offer was selected in the offers list. This was fixed.</li></ul>
+<strong>92256 Wrong pricing on Activity Group Packages in the receipt</strong>
+<ul><li>When a package offer's <b>Package Receipt Printing</b> is set to <b>Header Only</b>, the package line on the POS receipt now shows the package price.</li><li>Before, it could show the price of just one of the package's components, for example when the package had several items besides the activity. The receipt total was not affected.</li></ul>
