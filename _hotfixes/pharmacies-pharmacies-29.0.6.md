@@ -5,7 +5,7 @@ version: "29.0.6"
 subproduct: Pharmacies
 minor_version: "29.0"
 date: 2026-12-02 00:00:00+00:00
-order: 39
+order: 42
 guid: 4c5f21360c9169af08d603428ba9e14c9a1e7deb
 ---
 

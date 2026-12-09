@@ -5,7 +5,7 @@ version: "29.0.7"
 subproduct: Norway
 minor_version: "29.0"
 date: 2026-12-02 00:00:00+00:00
-order: 38
+order: 41
 guid: fc2a37f4d1408458b7bb0a6bedf012dc2fc0b8ea
 ---
 

@@ -5,7 +5,7 @@ version: "29.0.9"
 subproduct: Autotests
 minor_version: "29.0"
 date: 2026-12-01 00:00:00+00:00
-order: 10
+order: 12
 guid: 80377f3819a7037cd66206d05900e1871f697bf6
 ---
 
