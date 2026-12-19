@@ -5,7 +5,7 @@ version: "29.0.6"
 subproduct: Shopify BC Connector
 minor_version: "29.0"
 date: 2026-12-08 00:00:00+00:00
-order: 73
+order: 74
 guid: 016f81330f17e1a7322618950809c29ad1a2715f
 ---
 
